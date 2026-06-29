@@ -1,0 +1,11 @@
+.venv/
+
+__cache__/
+*.py[cod]
+
+.env
+
+.vscode/
+
+.DS_store
+Thumbs
